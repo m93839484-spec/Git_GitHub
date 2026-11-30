@@ -1,4 +1,6 @@
 console.log("change - Changed 3- change 12")
+console.log("this is an item of feature-1 for branch")
+console.log(`this is another update for feature 1`)
 console.log("v13")
 console.log("ADDED through other computer")
 console.log("agan in head after branching")

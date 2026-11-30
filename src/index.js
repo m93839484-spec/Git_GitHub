@@ -1,5 +1,7 @@
 console.log("index.js")
 console.log("version-12")
+console.log("this is an item of feature-1 for branch")
+console.log(`this is another update for feature 1`)
 console.log("version-13")
 console.log("ADDED through other computer")
 console.log("agan in head after branching")
